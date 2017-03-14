@@ -1,5 +1,39 @@
 The catalogue describes data **products** and **collections** of data products.
 
+## collection
+- `id` (UUID)
+- `name` (String) The name of the collection. For example, 'Sentinel-2 Raw', 'GB National Forest Inventory'
+- `footprint` (Geometry) The area covered by the collection. For example, for some collections it may be appropriate to specify a UK bounding box. This doesn't imply that there is necessarily data for the entire UK.
+- `metadata` (JSONB) The simple Topcat-compatible Gemini metadata document for the collection.
+
+
+### name 
+Naming convention as follows:
+project-productset-x-y-z-version
+
+Where x-y-z are product specific differentiators.
+No version exists for the top level product. previous version would have vX attributed.
+Version numbers start at 1 except in very special cases as these are all release products.
+
+Ie 
+Top level
+eodip/sentinel1/ard/backscatter
+
+Previous versions
+eodip/sentinel1/ard/backscatter/v2
+eodip/sentinel1/ard/backscatter/v1
+
+NB previous data that is not retained should be removed from the catalog.
+
+Examples
+eodip/sentinel1/ard/backscatter
+
+scotland-gov-gi/lidar-1/processed/dsm
+scotland-gov-gi/lidar-1/processed/dsm/gridded/27700/100000
+scotland-gov-gi/lidar-1/processed/dtm
+scotland-gov-gi/lidar-1/processed/dtm/gridded/27700/100000
+scotland-gov-gi/lidar-1/raw/las/gridded/27700/1000
+
 ## product
 - `id` (UUID) - internally generated database id
 - `collection_id` (UUID) The id of the product's associated collection. 
@@ -18,12 +52,6 @@ The catalogue describes data **products** and **collections** of data products.
 - each block provides information specific to the file or serivce. Descriptions and friendly names and user data for the product should not go here unless absolutely necessary. 
 
 example format : [Example](https://raw.githubusercontent.com/jncc/catalog/master/Docs/data.json)
-
-## collection
-- `id` (UUID)
-- `name` (String) The name of the collection. For example, 'Sentinel-2 Raw', 'GB National Forest Inventory'
-- `footprint` (Geometry) The area covered by the collection. For example, for some collections it may be appropriate to specify a UK bounding box. This doesn't imply that there is necessarily data for the entire UK.
-- `metadata` (JSONB) The simple Topcat-compatible Gemini metadata document for the collection.
 
 ## product_lineage
 
