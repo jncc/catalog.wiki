@@ -9,9 +9,9 @@ The catalogue describes data **products** and **collections** of data products.
 
 ### name 
 Naming convention as follows:  
-project-productset-x-y-z-version
+project/productset/x/y/z/version
 
-Where x-y-z are product specific differentiators.
+Where x/y/z are for product specific differentiation.
 No version exists for the top level product. previous version would have vX attributed.
 Version numbers start at 1 except in very special cases as these are all release products.
 
