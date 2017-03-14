@@ -8,31 +8,30 @@ The catalogue describes data **products** and **collections** of data products.
 
 
 ### name 
-Naming convention as follows:
+Naming convention as follows:  
 project-productset-x-y-z-version
 
 Where x-y-z are product specific differentiators.
 No version exists for the top level product. previous version would have vX attributed.
 Version numbers start at 1 except in very special cases as these are all release products.
 
-Ie 
-Top level
-eodip/sentinel1/ard/backscatter
+Ie  
+Top level  
+eodip/sentinel1/ard/backscatter  
 
 Previous versions
-eodip/sentinel1/ard/backscatter/v2
-eodip/sentinel1/ard/backscatter/v1
-
+eodip/sentinel1/ard/backscatter/v2  
+eodip/sentinel1/ard/backscatter/v1  
 NB previous data that is not retained should be removed from the catalog.
 
 Examples
-eodip/sentinel1/ard/backscatter
+eodip/sentinel1/ard/backscatter  
 
-scotland-gov-gi/lidar-1/processed/dsm
-scotland-gov-gi/lidar-1/processed/dsm/gridded/27700/100000
-scotland-gov-gi/lidar-1/processed/dtm
-scotland-gov-gi/lidar-1/processed/dtm/gridded/27700/100000
-scotland-gov-gi/lidar-1/raw/las/gridded/27700/1000
+scotland-gov-gi/lidar-1/processed/dsm  
+scotland-gov-gi/lidar-1/processed/dsm/gridded/27700/100000  
+scotland-gov-gi/lidar-1/processed/dtm  
+scotland-gov-gi/lidar-1/processed/dtm/gridded/27700/100000  
+scotland-gov-gi/lidar-1/raw/las/gridded/27700/1000  
 
 ## product
 - `id` (UUID) - internally generated database id
