@@ -68,36 +68,8 @@ Jsonb enables a simple table to be polymorphic. In our case a simple table can s
 * Jsonb is good for structured data that doesn't need to be queried in a maliable fassion. 
 * Conventional scalar data fields and relational structurs are good for data that needs to be queried in a maliable fassion and common dimensions that would be queried across products, ie spatial and temporal extents.
 
-
-
 collection 2
 S2_raw 1 ****> Sentinal_ARD 
 
 collection 1
 S2_raw 2 _|*****> Product
-
-Use cases for the storage of catalog data
-===========================================
-Principals
-- The product is a physical element of data for example and s2 ard product or a wms layer
-- A collection is a set of products and is not in itself an element of data
-
-## Handling products that are a composition of other smaller products
-
-
-Ie a wms layer for a collection of smaller products.
-
-Example:
-
-Scottish lidar data consists of: 
-- A set of raw las files
-- DSM and DTM 100 K tifs
-- A uk wide dsm and wms layer
-
-The data is dividid into collections of like products. 
-
-scotland-gov-gi/lidar-1/processed/dsm  
-scotland-gov-gi/lidar-1/processed/dsm/gridded/27700/100000  
-scotland-gov-gi/lidar-1/processed/dtm  
-scotland-gov-gi/lidar-1/processed/dtm/gridded/27700/100000  
-scotland-gov-gi/lidar-1/raw/las/gridded/27700/1000  
