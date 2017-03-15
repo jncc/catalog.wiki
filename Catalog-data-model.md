@@ -35,6 +35,7 @@ scotland-gov-gi/lidar-1/raw/las/gridded/27700/1000
 
 ## product
 - `id` (UUID) - internally generated database id
+- `name` - (String) The name of the product. For example, 'S1A_IW_GRDH_1SDH_20150506T101257_20150506T101327_005799_007748_866A'
 - `collection_id` (UUID) The id of the product's associated collection. 
 - `metadata` (JSONB) The simple Topcat-compatible Gemini metadata document for the product.
 - `properties` (JSONB) The product-specific properties. For example, for a Sentinel-2 product the properties would be the data returned by the ESA portal at the time the product is downloaded.
