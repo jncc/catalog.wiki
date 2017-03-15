@@ -1,4 +1,4 @@
-# Colleciton queries
+# Collection queries
 get: search/{collection name}?<product properties>
 Matches on collectionname*
 returns all matching products from all matching collections
